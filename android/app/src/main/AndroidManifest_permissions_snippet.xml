@@ -1,0 +1,14 @@
+<!--
+  This project isn't a full `flutter create` output — run `flutter create .`
+  first (see README) to generate the real android/ and ios/ folders, THEN
+  paste these permission lines inside the real
+  android/app/src/main/AndroidManifest.xml, above the <application> tag.
+-->
+
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+<uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+<uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+<uses-permission android:name="android.permission.CAMERA" />
+<uses-permission android:name="android.permission.RECORD_AUDIO" />

@@ -1,0 +1,40 @@
+name: video_editor_app
+description: A local Flutter + FFmpeg video editing app (cut, merge, text, music, mute, filters).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- FFmpeg engine ---
+  # NOTE: the original `ffmpeg_kit_flutter` package was retired in April 2025.
+  # ffmpeg_kit_flutter_new is the actively maintained community fork with an
+  # identical Dart API, so the code in this project works with either one.
+  ffmpeg_kit_flutter_new: ^2.0.0
+
+  # --- Media picking / playback ---
+  image_picker: ^1.1.2        # pick video from gallery
+  file_picker: ^8.1.2         # pick music / any file
+  video_player: ^2.9.2        # preview video
+  chewie: ^1.8.5              # nicer video player controls
+
+  # --- Storage / sharing ---
+  path_provider: ^2.1.4       # app sandbox / temp dirs
+  path: ^1.9.0
+  share_plus: ^10.1.2         # share/export finished video
+  permission_handler: ^11.3.1 # storage/media permissions
+
+  # --- UI ---
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
